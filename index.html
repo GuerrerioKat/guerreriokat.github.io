@@ -212,8 +212,6 @@
     <section id="publications">
       <h2>Publications <small>* co-first author</small></h2>
       <div id="pubs"></div>
-      <h4 class="sub">Current Projects</h4>
-      <div class="wip" id="progress"></div>
     </section>
 
     <section id="honors" class="grid2">
@@ -269,7 +267,6 @@
         </div>
       </div></div>`;
   });
-  render("progress", S.inProgress, p => `<div><b>${p.title}</b><p class="authors">${fmtAuthors(p.authors)}</p></div>`);
   render("awards", S.awards, a => `<li><span class="y">${a.year}</span><span>${a.title}${a.text ? `<small>${a.text}</small>` : ""}</span></li>`);
   render("talks", S.talks, t => `<li><span class="y">${t.date}</span><span>${t.title}<small>${t.venue}</small></span></li>`);
 
